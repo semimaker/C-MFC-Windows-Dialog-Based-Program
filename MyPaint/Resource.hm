@@ -1,0 +1,4 @@
+// Microsoft Visual C++ generated Help ID include file.
+// Used by MyPaint.rc
+//
+#define HIDC_EDIT1                      0x806603eb    // IDD_MYPAINT_DIALOG [영어(미국)]
