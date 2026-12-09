@@ -71,8 +71,7 @@ https://github.com/user-attachments/assets/e7df8af7-d835-4ed0-b754-807a82fad6a1
 - <[MFC] 다이얼로그(대화상자) 배경화면 바꾸기>(https://zadd.tistory.com/76)
 ### 기술 7. 자동 이모티콘
 - Skills : Pen, Ellipse, Line, OnButtonDown
-- 선을 이용하여 태극기 이모티콘을 제작한 후 좌표를 설정하여 위치를 옮긴 후
-  커서 클릭 시 자동으로 나타나도록 표현했습니다.
+- 태극기 이모티콘을 제작한 후 좌표를 설정하여 위치를 옮긴 후 커서 클릭 시 자동으로 나타나도록 표현했습니다.
 
 ## 어려웠던 문제 혹은 문제 해결
 1. 개발 환경 구축 : Visual Studio에서 mfc 업데이트를 추가로 진행하여 file open 문제를 해결했습니다.
